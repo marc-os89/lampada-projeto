@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f0f0f0; /* cor de fundo da página */
+  font-family: "Google Sans", sans-serif;
+}
+
+.container {
+  width: 70%;
+  height: 70%;
+  background-color: #ffffff; /* cor da seção */
+  border: 2px solid #333;    /* borda para destacar */
+  border-radius: 8px;        /* cantos levemente arredondados */
+  display: flex;
+  flex-direction: column;
+  justify-self: center;
+  align-items: center;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* sombra para dar destaque */
+  transition: background-color 0.6s ease; /* adiciona transição suave */
+}
+
+.container.luz-acesa {
+  background-color: #faf8ec;
+}
+
+.titulo {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+#paragrafo-principal {
+  font-size: 24px;
+  margin-top: 12px;
+}
+
+.lampada-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.lampada {
+  max-width: 200px;
+  margin-bottom: 20px;
+  transition: filter 0.6s ease, opacity 0.6s ease;
+}
+
+/* Efeito de brilho quando ligada */
+.lampada.ligada {
+  filter: brightness(1.5) drop-shadow(0 0 20px rgba(248, 206, 91, 0.829));
+  opacity: 1;
+}
+
+.lampada-box button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  background-color: #333;
+  color: #fff;
+  transition: background-color 0.3s;
+}
+
+.lampada-box button:hover {
+  background-color: #555;
+}
